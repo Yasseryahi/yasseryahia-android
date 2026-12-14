@@ -10,12 +10,12 @@ import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
 
 /**
- * رفع ملفات الحصة للسيرفر على أجزاء (٢ ميجا) — لو النت قطع، بيكمّل من آخر جزء وصل.
+ * رفع ملفات الحصة للسيرفر على أجزاء (٩٠٠ كيلو) — لو النت قطع، بيكمّل من آخر جزء وصل.
  * السيرفر: coach_upload.php (بيقبل بس ومعاه رمز الجهاز).
  */
 public class Uploader {
     public static final String URL_BASE = "https://yasseryahia.com/coach_upload.php";
-    private static final int CHUNK = 2 * 1024 * 1024;
+    private static final int CHUNK = 900 * 1024;   // أقل من ١ ميجا علشان حد السيرفر (nginx) الافتراضي
 
     public interface Progress { void on(String file, long done, long total); }
 

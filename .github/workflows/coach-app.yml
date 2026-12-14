@@ -24,6 +24,33 @@ jobs:
           echo "VC=$VC" >> $GITHUB_ENV
           set -o pipefail
           gradle --no-daemon -PvCode=$VC assembleDebug 2>&1 | tee /tmp/build.log
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Smoke test on emulator
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -camera-front emulated
+          script: |
+            mkdir -p /tmp/emu
+            adb logcat -c
+            adb install -r coach/app/build/outputs/apk/debug/*.apk
+            adb shell pm grant com.yasseryahia.coach android.permission.CAMERA
+            adb shell pm grant com.yasseryahia.coach android.permission.RECORD_AUDIO
+            adb shell pm grant com.yasseryahia.coach android.permission.ACCESS_FINE_LOCATION
+            adb shell monkey -p com.yasseryahia.coach -c android.intent.category.LAUNCHER 1
+            sleep 20
+            adb exec-out screencap -p > /tmp/emu/screen-start.png || true
+            adb shell input keyevent KEYCODE_BACK
+            sleep 2
+            adb exec-out screencap -p > /tmp/emu/screen-main.png || true
+            adb logcat -d > /tmp/emu/logcat.txt || true
       - name: Publish to coach-dist
         if: always()
         run: |
@@ -31,6 +58,9 @@ jobs:
           cp /tmp/build.log /tmp/dist/build.log 2>/dev/null || true
           grep -n -E "error:|FAILURE|What went wrong" -A6 /tmp/build.log > /tmp/dist/errors.txt 2>/dev/null || echo "no errors" > /tmp/dist/errors.txt
           cp coach/app/build/outputs/apk/debug/*.apk /tmp/dist/coach-recorder.apk 2>/dev/null || true
+          cp /tmp/emu/*.png /tmp/dist/ 2>/dev/null || true
+          grep -n -A40 "FATAL EXCEPTION" /tmp/emu/logcat.txt > /tmp/dist/crash.txt 2>/dev/null || echo "no crash" > /tmp/dist/crash.txt
+          grep -i -E "coach|CameraX|Camera2|Recorder" /tmp/emu/logcat.txt | tail -200 > /tmp/dist/app-log.txt 2>/dev/null || true
           echo "versionCode=${VC} run=${{ github.run_number }} sha=${{ github.sha }} status=${{ job.status }}" > /tmp/dist/BUILD.txt
           cd /tmp/dist
           git init -q -b coach-dist
