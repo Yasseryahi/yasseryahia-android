@@ -1,0 +1,199 @@
+12-14 17:52:07.050  1082  1134 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{com.android.camera2/com.android.camera.CameraLauncher}
+12-14 17:52:08.044   521   574 V BackupManagerService: [UserID:0] restoreAtInstall pkg=com.yasseryahia.coach token=1 restoreSet=0
+12-14 17:52:08.580   521   796 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='com.yasseryahia.coach, mAppProcessToken='null'}
+12-14 17:52:09.017  2554  2554 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-14 17:52:09.061  2554  2554 W Monkey  : args: [-p, com.yasseryahia.coach, -c, android.intent.category.LAUNCHER, 1]
+12-14 17:52:09.061  2554  2554 W Monkey  :  arg: "com.yasseryahia.coach"
+12-14 17:52:09.062  2554  2554 W Monkey  : data="com.yasseryahia.coach"
+12-14 17:52:09.193  1082  1134 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{com.yasseryahia.coach/com.yasseryahia.coach.MainActivity}
+12-14 17:52:09.271  1082  1134 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{com.android.camera2/com.android.camera.CameraLauncher}
+12-14 17:52:09.694   521   918 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.yasseryahia.coach/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-14 17:52:09.698   827   879 V WindowManagerShell: Transition requested: android.os.BinderProxy@fcf1d44 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.yasseryahia.coach/.MainActivity } baseActivity=ComponentInfo{com.yasseryahia.coach/com.yasseryahia.coach.MainActivity} topActivity=ComponentInfo{com.yasseryahia.coach/com.yasseryahia.coach.MainActivity} origActivity=null realActivity=ComponentInfo{com.yasseryahia.coach/com.yasseryahia.coach.MainActivity} numActivities=1 lastActiveTime=33237 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@cb25e2d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{471ff62 com.yasseryahia.coach.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-14 17:52:09.903   521   918 D CoreBackPreview: Window{4e27e0a u0 Splash Screen com.yasseryahia.coach}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1a9f3, mPriority=0, mIsAnimationCallback=false}
+12-14 17:52:10.315   521   549 I ActivityManager: Start proc 2658:com.yasseryahia.coach/u0a192 for next-top-activity {com.yasseryahia.coach/com.yasseryahia.coach.MainActivity}
+12-14 17:52:10.420   828   828 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.yasseryahia.coach, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-14 17:52:10.446   521   538 V WindowManager: Sent Transition #6 createdAt=12-14 17:52:09.552 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.yasseryahia.coach/.MainActivity } baseActivity=ComponentInfo{com.yasseryahia.coach/com.yasseryahia.coach.MainActivity} topActivity=ComponentInfo{com.yasseryahia.coach/com.yasseryahia.coach.MainActivity} origActivity=null realActivity=ComponentInfo{com.yasseryahia.coach/com.yasseryahia.coach.MainActivity} numActivities=1 lastActiveTime=33237 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{df863a Task{572c489 #8 type=standard A=10192:com.yasseryahia.coach}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4ee02eb com.yasseryahia.coach.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-14 17:52:10.446   521   538 V WindowManager:     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{df863a Task{572c489 #8 type=standard A=10192:com.yasseryahia.coach}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x8af6ddc sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0 endFixedRotation=1},{WCT{RemoteToken{afd0848 Task{e7eafc8 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xbe2af48 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-14 17:52:10.446   521   538 V WindowManager:     info={id=7 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{df863a Task{572c489 #8 type=standard A=10192:com.yasseryahia.coach}}} m=CHANGE f=NONE p=WCT{RemoteToken{5f2a6e1 DefaultTaskDisplayArea@257740073}} leash=Surface(name=Task=8)/@0x8af6ddc sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1},{WCT{RemoteToken{5f2a6e1 DefaultTaskDisplayArea@257740073}} m=CHANGE f=NONE p=WCT{RemoteToken{a2fcc06 Display{#0 state=ON size=640x320 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xed5e5eb sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1},{WCT{RemoteToken{a2fcc06 Display{#0 state=ON size=640x320 ROTATION_90}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x1b93de4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:3}]}
+12-14 17:52:10.761  2658  2658 I sseryahia.coach: Late-enabling -Xcheck:jni
+12-14 17:52:10.792  2658  2658 I sseryahia.coach: Using CollectorTypeCC GC.
+12-14 17:52:10.792  2658  2658 W sseryahia.coach: Unexpected CPU variant for x86: x86_64.
+12-14 17:52:10.792  2658  2658 W sseryahia.coach: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-14 17:52:10.890  2658  2658 W ziparchive: Unable to open '/data/app/~~f6BpBLUsFCLCtpTdz6drsw==/com.yasseryahia.coach-AWySmpVrohuVRaDajm8M3Q==/base.dm': No such file or directory
+12-14 17:52:10.890  2658  2658 W ziparchive: Unable to open '/data/app/~~f6BpBLUsFCLCtpTdz6drsw==/com.yasseryahia.coach-AWySmpVrohuVRaDajm8M3Q==/base.dm': No such file or directory
+12-14 17:52:10.990  2658  2658 D nativeloader: Configuring clns-6 for other apk /data/app/~~f6BpBLUsFCLCtpTdz6drsw==/com.yasseryahia.coach-AWySmpVrohuVRaDajm8M3Q==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~f6BpBLUsFCLCtpTdz6drsw==/com.yasseryahia.coach-AWySmpVrohuVRaDajm8M3Q==/lib/x86_64:/data/app/~~f6BpBLUsFCLCtpTdz6drsw==/com.yasseryahia.coach-AWySmpVrohuVRaDajm8M3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.yasseryahia.coach
+12-14 17:52:11.006  1035  1035 D CarrierSvcBindHelper: onPackageAdded: com.yasseryahia.coach
+12-14 17:52:11.017  2658  2658 V GraphicsEnvironment: ANGLE GameManagerService for com.yasseryahia.coach: false
+12-14 17:52:11.018  2658  2658 V GraphicsEnvironment: com.yasseryahia.coach is not listed in per-application setting
+12-14 17:52:11.272  1035  1332 D ImsResolver: maybeAddedImsService, packageName: com.yasseryahia.coach
+12-14 17:52:11.273  1035  1035 D CarrierSvcBindHelper: onPackageModified: com.yasseryahia.coach
+12-14 17:52:11.290  1035  1332 D ImsResolver: maybeAddedImsService, packageName: com.yasseryahia.coach
+12-14 17:52:11.636  2658  2658 W sseryahia.coach: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-14 17:52:11.652  2658  2658 D CameraX : QuirkSettings from app metadata: null
+12-14 17:52:11.652  2658  2658 D CameraX : QuirkSettings by default: QuirkSettings{enabledWhenDeviceHasQuirk=true, forceEnabledQuirks=[], forceDisabledQuirks=[]}
+12-14 17:52:11.679  2658  2915 D DeviceQuirks: camera2 DeviceQuirks = 
+12-14 17:52:11.879  2658  2915 D Camera2CameraCoordinator: Updated concurrent camera map: {0=[1], 1=[0]}
+12-14 17:52:11.881  2658  2915 D Camera2CameraFactory: Updated available camera list: [] -> [0, 1]
+12-14 17:52:11.941   521   590 D CoreBackPreview: Window{faa8c87 u0 com.yasseryahia.coach/com.yasseryahia.coach.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3372b57, mPriority=0, mIsAnimationCallback=false}
+12-14 17:52:12.006  2658  2915 D CameraQuirks: camera2 CameraQuirks = 
+12-14 17:52:12.069  2658  2915 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_3
+12-14 17:52:12.091  2658  2915 D CameraQuirks: camera2 CameraQuirks = 
+12-14 17:52:12.092  2658  2915 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_FULL
+12-14 17:52:12.095  2658  2915 I Camera2PresenceSrc: Starting system availability monitoring.
+12-14 17:52:12.096  2658  2931 D Camera2PresenceSrc: System onCameraAvailable: 0
+12-14 17:52:12.096  2658  2931 D Camera2PresenceSrc: System onCameraAvailable: 1
+12-14 17:52:12.098  2658  2931 D Camera2PresenceSrc: [FetchData] Refreshed camera list: CameraIdentifier{cameraIds=0}, CameraIdentifier{cameraIds=1}
+12-14 17:52:12.098  2658  2931 D Camera2PresenceSrc: [FetchData] Refreshed camera list: CameraIdentifier{cameraIds=0}, CameraIdentifier{cameraIds=1}
+12-14 17:52:12.098  2658  2931 D Camera2PresenceSrc: [FetchData] Refreshed camera list: CameraIdentifier{cameraIds=0}, CameraIdentifier{cameraIds=1}
+12-14 17:52:12.688  2833  2974 I cr_CachingUmaRecorder: Flushed 13 samples from 13 histograms.
+12-14 17:52:12.842   521   538 W ziparchive: Unable to open '/data/app/~~f6BpBLUsFCLCtpTdz6drsw==/com.yasseryahia.coach-AWySmpVrohuVRaDajm8M3Q==/base.dm': No such file or directory
+12-14 17:52:12.847   521   538 I ActivityTaskManager: Displayed com.yasseryahia.coach/.MainActivity for user 0: +3s409ms
+12-14 17:52:12.857   521  2199 D CoreBackPreview: Window{e9a577 u0 com.yasseryahia.coach/com.yasseryahia.coach.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2c21477, mPriority=0, mIsAnimationCallback=false}
+12-14 17:52:12.889  2658  2931 D Camera2PresenceSrc: System onCameraAccessPrioritiesChanged.
+12-14 17:52:12.890  2658  2915 D Camera2PresenceSrc: [FetchData] Refreshed camera list: CameraIdentifier{cameraIds=0}, CameraIdentifier{cameraIds=1}
+12-14 17:52:13.007   521  1938 W InputManager-JNI: Input channel object '4e27e0a Splash Screen com.yasseryahia.coach (client)' was disposed without first being removed with the input manager!
+12-14 17:52:13.008   521  1860 D CoreBackPreview: Window{4e27e0a u0 Splash Screen com.yasseryahia.coach EXITING}: Setting back callback null
+12-14 17:52:13.069  2658  2658 D Recorder: mRequiredFreeStorageBytes = 50 MB
+12-14 17:52:13.262  2658  2658 D CameraQuirks: camera2 CameraQuirks = 
+12-14 17:52:13.277  2658  2658 D CameraQuirks: camera2 CameraQuirks = 
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at android.hardware.camera2.params.StreamConfigurationMap.getInternalFormatDuration(StreamConfigurationMap.java:1687)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at android.hardware.camera2.params.StreamConfigurationMap.getOutputMinFrameDuration(StreamConfigurationMap.java:953)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.compat.StreamConfigurationMapCompatApi23Impl.getOutputMinFrameDuration(StreamConfigurationMapCompatApi23Impl.java:41)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.compat.StreamConfigurationMapCompat.getOutputMinFrameDuration(StreamConfigurationMapCompat.java:134)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getMaxFrameRate(SupportedSurfaceCombination.java:455)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getMaxFrameRate(SupportedSurfaceCombination.java:448)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getUpdatedMaximumFps(SupportedSurfaceCombination.java:716)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getSurfaceConfigListAndFpsCeiling(SupportedSurfaceCombination.java:1648)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.resolveSpecsBySettings(SupportedSurfaceCombination.java:991)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.resolveSpecsByCheckingMethod(SupportedSurfaceCombination.java:903)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getSuggestedStreamSpecifications(SupportedSurfaceCombination.java:813)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.Camera2DeviceSurfaceManager.getSuggestedStreamSpecs(Camera2DeviceSurfaceManager.java:227)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at com.yasseryahia.coach.MainActivity.bindCameras(MainActivity.java:263)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at com.yasseryahia.coach.MainActivity.lambda$startCamera$7(MainActivity.java:225)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at com.yasseryahia.coach.MainActivity.$r8$lambda$wUl-7RmV1PEoG9FdcjcE4dUNkME(Unknown Source:0)
+12-14 17:52:13.280  2658  2658 W StreamConfigurationMapCompat: 	at com.yasseryahia.coach.MainActivity$$ExternalSyntheticLambda16.run(D8$$SyntheticClass:0)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at android.hardware.camera2.params.StreamConfigurationMap.getInternalFormatDuration(StreamConfigurationMap.java:1687)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at android.hardware.camera2.params.StreamConfigurationMap.getOutputMinFrameDuration(StreamConfigurationMap.java:953)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.compat.StreamConfigurationMapCompatApi23Impl.getOutputMinFrameDuration(StreamConfigurationMapCompatApi23Impl.java:41)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.compat.StreamConfigurationMapCompat.getOutputMinFrameDuration(StreamConfigurationMapCompat.java:134)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getMaxFrameRate(SupportedSurfaceCombination.java:455)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getMaxFrameRate(SupportedSurfaceCombination.java:448)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getUpdatedMaximumFps(SupportedSurfaceCombination.java:716)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getSurfaceConfigListAndFpsCeiling(SupportedSurfaceCombination.java:1648)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.findBestSizesAndFps(SupportedSurfaceCombination.java:1180)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.resolveSpecsBySettings(SupportedSurfaceCombination.java:1012)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.resolveSpecsByCheckingMethod(SupportedSurfaceCombination.java:903)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.SupportedSurfaceCombination.getSuggestedStreamSpecifications(SupportedSurfaceCombination.java:813)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at androidx.camera.camera2.internal.Camera2DeviceSurfaceManager.getSuggestedStreamSpecs(Camera2DeviceSurfaceManager.java:227)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at com.yasseryahia.coach.MainActivity.bindCameras(MainActivity.java:263)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at com.yasseryahia.coach.MainActivity.lambda$startCamera$7(MainActivity.java:225)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at com.yasseryahia.coach.MainActivity.$r8$lambda$wUl-7RmV1PEoG9FdcjcE4dUNkME(Unknown Source:0)
+12-14 17:52:13.281  2658  2658 W StreamConfigurationMapCompat: 	at com.yasseryahia.coach.MainActivity$$ExternalSyntheticLambda16.run(D8$$SyntheticClass:0)
+12-14 17:52:13.299  2658  2658 D StreamSharing: onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=1856x1392, originalConfiguredResolution=1856x1392, dynamicRange=DynamicRange@4a5bcc1{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=androidx.camera.camera2.impl.Camera2ImplConfig@c4b5dec, zslDisabled=false}, secondaryStreamSpec StreamSpec{resolution=1856x1392, originalConfiguredResolution=1856x1392, dynamicRange=DynamicRange@89063fd{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=androidx.camera.camera2.impl.Camera2ImplConfig@33d15b5, zslDisabled=false}
+12-14 17:52:13.349  2658  2658 D VideoCapture: onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=1280x720, originalConfiguredResolution=1280x720, dynamicRange=DynamicRange@4a5bcc1{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=androidx.camera.camera2.impl.Camera2ImplConfig@c4b5dec, zslDisabled=false}, secondaryStreamSpec null
+12-14 17:52:13.349  2658  2658 D Preview : onSuggestedStreamSpecUpdated: primaryStreamSpec = StreamSpec{resolution=320x240, originalConfiguredResolution=320x240, dynamicRange=DynamicRange@4a5bcc1{encoding=SDR, bitDepth=8}, sessionType=0, expectedFrameRateRange=[0, 0], implementationOptions=androidx.camera.camera2.impl.Camera2ImplConfig@c4b5dec, zslDisabled=false}, secondaryStreamSpec null
+12-14 17:52:13.362  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Use case androidx.camera.core.streamsharing.StreamSharing-35572d93-a881-4f3b-aee5-808d95fbc04c16182731 ACTIVE
+12-14 17:52:13.367  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Use case androidx.camera.core.streamsharing.StreamSharing-35572d93-a881-4f3b-aee5-808d95fbc04c16182731 ACTIVE
+12-14 17:52:13.373  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Use case androidx.camera.core.streamsharing.StreamSharing-35572d93-a881-4f3b-aee5-808d95fbc04c16182731 ACTIVE
+12-14 17:52:13.376  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Use case androidx.camera.core.streamsharing.StreamSharing-35572d93-a881-4f3b-aee5-808d95fbc04c16182731 ACTIVE
+12-14 17:52:13.552  2658  2658 D Recorder: Surface is requested in state: CONFIGURING, Current surface: 0
+12-14 17:52:13.565  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Use cases [androidx.camera.core.streamsharing.StreamSharing-35572d93-a881-4f3b-aee5-808d95fbc04c16182731] now ATTACHED
+12-14 17:52:13.565  2658  2931 D Camera2CameraControlImp: setActive: isActive = true
+12-14 17:52:13.567  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Resetting Capture Session
+12-14 17:52:13.569  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Use cases [androidx.camera.core.streamsharing.StreamSharing-35572d93-a881-4f3b-aee5-808d95fbc04c16182731] now ATTACHED
+12-14 17:52:13.569  2658  2915 D Camera2CameraControlImp: setActive: isActive = true
+12-14 17:52:13.571  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Resetting Capture Session
+12-14 17:52:13.571  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Skipping Capture Session state check due to current camera state: INITIALIZED and previous session status: false
+12-14 17:52:13.571  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Releasing session in state INITIALIZED
+12-14 17:52:13.582  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Attempting to force open the camera.
+12-14 17:52:13.583  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Opening camera.
+12-14 17:52:13.583  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Transitioning camera internal state: INITIALIZED --> OPENING
+12-14 17:52:13.585   521   810 I ImeTracker: com.yasseryahia.coach:6940e45c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-14 17:52:13.586   521   810 I ImeTracker: com.yasseryahia.coach:6940e45c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-14 17:52:13.623  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.yasseryahia.coach fieldId=0 fieldName=null extras=null}, false)
+12-14 17:52:13.654  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Skipping Capture Session state check due to current camera state: INITIALIZED and previous session status: false
+12-14 17:52:13.655  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Releasing session in state INITIALIZED
+12-14 17:52:13.655  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Attempting to force open the camera.
+12-14 17:52:13.659  1658  3053 I cr_CachingUmaRecorder: Flushed 8 samples from 8 histograms.
+12-14 17:52:13.706  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Opening camera.
+12-14 17:52:13.724  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Transitioning camera internal state: INITIALIZED --> OPENING
+12-14 17:52:13.843   460   517 I CameraService: CameraService::connect call (PID 2658 "com.yasseryahia.coach", camera ID 0) and Camera API version 2
+12-14 17:52:13.845  2658  3119 D Recorder: Using supported quality of ConstantQuality{value=5, highSpeedValue=2003, name=HD, typicalSizes=[1280x720]} for surface size 1280x720
+12-14 17:52:13.845  2658  3119 D Recorder: mResolvedEncoderProfiles = VideoValidatedEncoderProfilesProxy{defaultDurationSeconds=60, recommendedFileFormat=2, audioProfiles=[AudioProfileProxy{codec=1, mediaType=audio/3gpp, bitrate=12200, sampleRate=8000, channels=1, profile=-1}], videoProfiles=[VideoProfileProxy{codec=2, mediaType=video/avc, bitrate=1200000, frameRate=30, width=1280, height=720, profile=-1, bitDepth=8, chromaSubsampling=0, hdrFormat=0}], defaultAudioProfile=AudioProfileProxy{codec=1, mediaType=audio/3gpp, bitrate=12200, sampleRate=8000, channels=1, profile=-1}, defaultVideoProfile=VideoProfileProxy{codec=2, mediaType=video/avc, bitrate=1200000, frameRate=30, width=1280, height=720, profile=-1, bitDepth=8, chromaSubsampling=0, hdrFormat=0}}
+12-14 17:52:13.845  2658  3119 D Recorder: Try to safely release video encoder: null
+12-14 17:52:13.845  2658  3119 D Recorder: Video source has transitioned to state: ACTIVE_NON_STREAMING
+12-14 17:52:13.873   460   517 I Camera2ClientBase: Camera 0: Opened. Client: com.yasseryahia.coach (PID 2658, UID 10192)
+12-14 17:52:13.874   460   517 I CameraService: makeClient: Camera2 API, override to portrait 1
+12-14 17:52:14.065  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Use case androidx.camera.core.streamsharing.StreamSharing-35572d93-a881-4f3b-aee5-808d95fbc04c16182731 ACTIVE
+12-14 17:52:14.089   460  3165 I CameraService: CameraService::connect call (PID 2658 "com.yasseryahia.coach", camera ID 1) and Camera API version 2
+12-14 17:52:14.104  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} CameraDevice.onOpened()
+12-14 17:52:14.107  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Transitioning camera internal state: OPENING --> OPENED
+12-14 17:52:14.118  2658  2931 D Camera2PresenceSrc: System onCameraUnavailable: 0
+12-14 17:52:14.128  2658  2931 D Camera2PresenceSrc: [FetchData] Refreshed camera list: CameraIdentifier{cameraIds=0}, CameraIdentifier{cameraIds=1}
+12-14 17:52:14.152   460  3165 I Camera2ClientBase: Camera 1: Opened. Client: com.yasseryahia.coach (PID 2658, UID 10192)
+12-14 17:52:14.152   460  3165 I CameraService: makeClient: Camera2 API, override to portrait 1
+12-14 17:52:14.216  2658  2931 D Camera2PresenceSrc: System onCameraUnavailable: 1
+12-14 17:52:14.217  2658  2931 D Camera2PresenceSrc: [FetchData] Refreshed camera list: CameraIdentifier{cameraIds=0}, CameraIdentifier{cameraIds=1}
+12-14 17:52:14.262  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Use case androidx.camera.core.streamsharing.StreamSharing-35572d93-a881-4f3b-aee5-808d95fbc04c16182731 ACTIVE
+12-14 17:52:14.269  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} CameraDevice.onOpened()
+12-14 17:52:14.275  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Transitioning camera internal state: OPENING --> OPENED
+12-14 17:52:14.291  2658  2915 D SyncCaptureSessionBase: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@599563f] getSurface done with results: [Surface(name=android.graphics.SurfaceTexture@df944e)/@0x422d67c]
+12-14 17:52:14.297  2658  2915 D Camera2CaptureRequestBuilder: template type = 3
+12-14 17:52:14.301  2658  2915 D Camera2CaptureRequestBuilder: applyAeFpsRange: expectedFrameRateRange = [0, 0]
+12-14 17:52:14.304  2658  2915 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@599563f] start openCaptureSession
+12-14 17:52:14.433  2658  3119 D Recorder: VideoEncoder is created. androidx.camera.video.internal.encoder.EncoderImpl@1ad7f36
+12-14 17:52:14.434  2658  3119 D Recorder: Transitioning streamId: 0 --> 102030328
+12-14 17:52:14.437  2658  3119 D Recorder: Transitioning Recorder internal state: CONFIGURING --> IDLING
+12-14 17:52:14.470   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{ba174d0 com.google.android.youtube/10139} BLOCKED
+12-14 17:52:14.471   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{a011dd5 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-14 17:52:14.472   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{50d74db com.google.android.as/10125} BLOCKED
+12-14 17:52:14.472   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{cb7ab78 com.google.android.gm/10140} BLOCKED
+12-14 17:52:14.477   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{a479ab6 com.google.android.devicelockcontroller/10189} BLOCKED
+12-14 17:52:14.477   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{6483b7 com.google.android.dialer/10128} BLOCKED
+12-14 17:52:14.477   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{1780724 com.google.android.contacts/10153} BLOCKED
+12-14 17:52:14.477   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{c20328d com.google.android.partnersetup/10124} BLOCKED
+12-14 17:52:14.477   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{f2aac42 com.google.android.apps.youtube.music/10156} BLOCKED
+12-14 17:52:14.477   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{2b3a453 com.google.android.cellbroadcastreceiver/10184} BLOCKED
+12-14 17:52:14.477   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{dc07190 com.google.android.inputmethod.latin/10142} BLOCKED
+12-14 17:52:14.577  2658  2915 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@599563f] Session onConfigured()
+12-14 17:52:14.577  2658  2915 D Camera2CaptureRequestBuilder: createCaptureRequest
+12-14 17:52:14.578  2658  2915 D Camera2CaptureRequestBuilder: applyAeFpsRange: expectedFrameRateRange = [0, 0]
+12-14 17:52:14.578  2658  2915 D Camera2CaptureRequestBuilder: applyVideoStabilization: mode = null
+12-14 17:52:14.586  2658  2915 D Camera2CameraImpl: {Camera@61af1ef[id=1]} Transitioning camera internal state: OPENED --> CONFIGURED
+12-14 17:52:14.595  2658  2931 D SyncCaptureSessionBase: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@51204c5] getSurface done with results: [Surface(name=android.graphics.SurfaceTexture@4fb6c76)/@0xce68ee4]
+12-14 17:52:14.597  2658  2931 D Camera2CaptureRequestBuilder: template type = 3
+12-14 17:52:14.598  2658  2931 D Camera2CaptureRequestBuilder: applyAeFpsRange: expectedFrameRateRange = [0, 0]
+12-14 17:52:14.598  2658  2931 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@51204c5] start openCaptureSession
+12-14 17:52:14.641  2658  2931 D SyncCaptureSessionImpl: [androidx.camera.camera2.internal.SynchronizedCaptureSessionImpl@51204c5] Session onConfigured()
+12-14 17:52:14.671  2658  2931 D Camera2CaptureRequestBuilder: createCaptureRequest
+12-14 17:52:14.687  2658  2931 D Camera2CaptureRequestBuilder: applyAeFpsRange: expectedFrameRateRange = [0, 0]
+12-14 17:52:14.687  2658  2931 D Camera2CaptureRequestBuilder: applyVideoStabilization: mode = null
+12-14 17:52:14.696  2658  2931 D Camera2CameraImpl: {Camera@65f1c82[id=0]} Transitioning camera internal state: OPENED --> CONFIGURED
+12-14 17:52:17.022  1566  1566 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.yasseryahia.coach], userId:[0], reason:[package is added.].
+12-14 17:52:17.599  2658  3365 D ProfileInstaller: Installing profile for com.yasseryahia.coach
+12-14 17:52:18.847  1566  1566 I AiAiEcho: AppFetcherImpl onPackageChanged com.yasseryahia.coach.
+12-14 17:52:18.883  1566  2969 I AiAiEcho: AppIndexer Package:[com.yasseryahia.coach] UserProfile:[0] Enabled:[true].
+12-14 17:52:18.883  1566  2969 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.yasseryahia.coach], userId:[0], reason:[package is updated.].
+12-14 17:52:21.596  2658  2715 I sseryahia.coach: Background concurrent copying GC freed 91147(4689KB) AllocSpace objects, 3(60KB) LOS objects, 49% free, 3812KB/7624KB, paused 50us,9us total 790.794ms
+12-14 17:52:23.391   521   549 I ActivityManager: Start proc 3734:com.android.camera2/u0a145 for broadcast {com.android.camera2/com.android.camera.SetActivitiesCameraReceiver}
+12-14 17:52:23.531  3734  3734 I android.camera2: Using CollectorTypeCC GC.
+12-14 17:52:23.532  3734  3734 W android.camera2: Unexpected CPU variant for x86: x86_64.
+12-14 17:52:23.532  3734  3734 W android.camera2: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-14 17:52:23.534  3734  3734 E android.camera2: Not starting debugger since process cannot load the jdwp agent.
+12-14 17:52:23.830  3734  3734 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=1000, uses_libraries=ALL, library_path=/product/app/Camera2/lib/x86_64:/product/app/Camera2/Camera2.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.camera2
+12-14 17:52:23.867  3734  3734 D nativeloader: Configuring product-clns-7 for unbundled product apk /product/app/Camera2/Camera2.apk. target_sdk_version=1000, uses_libraries=, library_path=/product/app/Camera2/lib/x86_64:/product/app/Camera2/Camera2.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.camera2:/product/lib64:/system/product/lib64
+12-14 17:52:24.002  3734  3734 V GraphicsEnvironment: ANGLE GameManagerService for com.android.camera2: false
+12-14 17:52:24.003  3734  3734 V GraphicsEnvironment: com.android.camera2 is not listed in per-application setting
+12-14 17:52:24.504   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{6829be4 com.android.camera2/10145} BLOCKED
+12-14 17:52:24.504   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{774084d com.google.android.gm/10140} BLOCKED
+12-14 17:52:24.504   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{f7d2f02 com.google.android.contacts/10153} BLOCKED
+12-14 17:52:24.504   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{a2bd013 com.google.android.settings.intelligence/10118} BLOCKED
+12-14 17:52:24.504   521   574 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{fbf9250 com.google.android.apps.youtube.music/10156} BLOCKED
+12-14 17:52:24.535  1035  1035 D CarrierSvcBindHelper: onPackageModified: com.android.camera2
+12-14 17:52:25.333  1035  1332 D ImsResolver: maybeAddedImsService, packageName: com.android.camera2
+12-14 17:52:28.921   521  2198 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{51f99b6 com.google.android.gm/10140} BLOCKED
+12-14 17:52:30.818   521   590 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{129cef2 com.google.android.settings.intelligence/10118} BLOCKED
+12-14 17:52:30.830   521  2196 I AppsFilter: interaction: PackageSetting{3b5ac93 com.yasseryahia.coach/10192} -> PackageSetting{d070943 com.google.android.settings.intelligence/10118} BLOCKED
+12-14 17:52:32.437  1566  1566 I AiAiEcho: AppFetcherImpl onPackageChanged com.android.camera2.
+12-14 17:52:32.440  1566  3363 I AiAiEcho: AppIndexer Package:[com.android.camera2] UserProfile:[0] Enabled:[true].
+12-14 17:52:32.440  1566  3363 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.android.camera2], userId:[0], reason:[package is updated.].
