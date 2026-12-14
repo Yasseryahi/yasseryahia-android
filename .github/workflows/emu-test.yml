@@ -3,6 +3,7 @@ name: emu-test
 on:
   push:
     branches: [main]
+    paths-ignore: ['coach/**', '.github/workflows/coach-app.yml']
   workflow_dispatch:
 permissions:
   contents: write

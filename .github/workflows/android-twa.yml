@@ -4,7 +4,7 @@ name: android-twa
 on:
   push:
     branches: [main]
-    paths-ignore: ['README.md']
+    paths-ignore: ['README.md', 'coach/**', '.github/workflows/coach-app.yml']
   workflow_dispatch:
 permissions:
   contents: write

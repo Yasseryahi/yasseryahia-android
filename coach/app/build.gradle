@@ -1,0 +1,46 @@
+// المدرب الذكي — المرحلة ١: تطبيق تسجيل الحصص (الكاميرتين + الصوت + GPS + الحسّاسات) ورفعها للسيرفر.
+// البناء على GitHub Actions (.github/workflows/coach-app.yml) → فرع coach-dist (APK بتوقيع debug للتجربة).
+plugins { id 'com.android.application' }
+
+def vCode = (project.findProperty('vCode') ?: '1') as int
+def camerax = '1.5.0'
+
+android {
+    namespace 'com.yasseryahia.coach'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.yasseryahia.coach'
+        minSdk 28
+        targetSdk 36
+        versionCode vCode
+        versionName "0.1.${vCode}"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    // مفتاح تجربة ثابت (مش مفتاح النشر) — علشان كل نسخة جديدة تتسطّب فوق القديمة من غير ما الحصص المتسجّلة تتمسح
+    signingConfigs {
+        test {
+            storeFile file('coach-test.keystore')
+            storePassword 'coachtest'
+            keyAlias 'coach'
+            keyPassword 'coachtest'
+        }
+    }
+    buildTypes {
+        debug { signingConfig signingConfigs.test }
+    }
+}
+
+dependencies {
+    implementation "androidx.camera:camera-core:${camerax}"
+    implementation "androidx.camera:camera-camera2:${camerax}"
+    implementation "androidx.camera:camera-lifecycle:${camerax}"
+    implementation "androidx.camera:camera-video:${camerax}"
+    implementation "androidx.camera:camera-view:${camerax}"
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'com.google.guava:guava:33.3.1-android'
+}
